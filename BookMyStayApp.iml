@@ -1,4 +1,11 @@
-git init
-git branch -M main
-git remote add origin https://github.com/reddymohithreddy080108/BookMyStayApp.git
-git remote -v
+public class BookMyStayApp {
+
+    public static void main(String[] args) {
+
+        System.out.println("   Welcome to Hotel Booking System  ");
+        System.out.println("   Version: 1.0                     ");
+
+        System.out.println("Application started successfully.");
+        System.out.println("Application terminating...");
+    }
+}
